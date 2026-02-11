@@ -82,8 +82,7 @@ We retain your personal information for as long as necessary to fulfill the purp
 
 If you have any questions about this Privacy Policy or our data practices, please contact us at:
 
-- **Email:** [Your Email Address]
-- **Address:** [Your Mailing Address]
+- **Email:** Daniel@DanielBuenrrostro.com
 
 ## Compliance
 
